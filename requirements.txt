@@ -1,5 +1,5 @@
 #beacontools[scan]
 requests
-cbor2==4
+cbor2==5.9.0
 pubnub>=4.2.1
 beacontools
